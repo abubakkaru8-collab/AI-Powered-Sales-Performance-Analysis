@@ -119,7 +119,7 @@ All figures are taken directly from the dashboard visuals.
 ## Screenshots
 
 ### Final Dashboard
-![Sales Performance & AI Insights Dashboard](Screenshots/01_Dashboard_Overview.png)
+![Sales Performance & AI Insights Dashboard](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis/blob/f890415b1af528e7c32211870d3248ac6e01ea89/01_Dashboard_Overview.png)
 
 ### Dataset Preview
 ![Dataset preview]()
