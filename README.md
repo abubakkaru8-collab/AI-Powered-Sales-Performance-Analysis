@@ -74,7 +74,7 @@ The **SalesData** table contains six fields, with dates running from January 202
 
 The model has two tables, **SalesData** and **Calendar**, joined on the **Date** field. The Calendar table supports the date-based trend analysis.
 
-![Data model](Screenshots/03_Data_Model.png)
+![Data model](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis/blob/db1f59b67a03298dbe604440efd9c5c4bfb025b7/03_Data_Model.png)
 
 ## DAX Measures
 
@@ -122,7 +122,7 @@ All figures are taken directly from the dashboard visuals.
 ![Sales Performance & AI Insights Dashboard](Screenshots/01_Dashboard_Overview.png)
 
 ### Dataset Preview
-![Dataset preview](Screenshots/02_Dataset_Preview.png)
+![Dataset preview]()
 
 ### Data Model
 ![Data model](Screenshots/03_Data_Model.png)
