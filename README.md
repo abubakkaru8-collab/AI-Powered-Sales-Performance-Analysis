@@ -122,10 +122,10 @@ All figures are taken directly from the dashboard visuals.
 ![Sales Performance & AI Insights Dashboard](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis/blob/f890415b1af528e7c32211870d3248ac6e01ea89/01_Dashboard_Overview.png)
 
 ### Dataset Preview
-![Dataset preview]()
+![Dataset preview](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis/blob/0186f2fe42442bffa90e19ddc785e62e9eb698d8/02_Dataset_Preview.png)
 
 ### Data Model
-![Data model](Screenshots/03_Data_Model.png)
+![Data model](https://github.com/abubakkaru8-collab/AI-Powered-Sales-Performance-Analysis/blob/0186f2fe42442bffa90e19ddc785e62e9eb698d8/03_Data_Model.png)
 
 ## Project Workflow
 
